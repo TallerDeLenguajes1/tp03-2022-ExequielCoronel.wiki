@@ -4,7 +4,7 @@ Herramienta informática con el objetivo de crear paginas web de manera mas **ag
 ***
 
 # Memoria dinamica y estatica
-La diferencia principal entre ambas es que la **Dinamica** se otorga y puede ser modificada en tiempo de ejecución del programa mientras que la **Estatica** se conoce de antemano en la compilación y no puede ser modificada durante la ejecucion del programa. 
+La diferencia principal entre ambas es que la **Dinamica** se otorga y se puede modificar su tamaño en tiempo de ejecución del programa mientras que la **Estatica** se conoce el tamaño a reservar de antemano en la compilación y no puede ser modificado durante la ejecucion del programa. 
 ## Caracteristicas:
 > * La memoria estatica es liberada automaticamente, mientras que la dinamica debe ser liberada por el programador.
 > * elementos de la Memoria estatica son almacenados en el **Stack**, mientras que en la dinamica son almacenados en el **Heap**.
