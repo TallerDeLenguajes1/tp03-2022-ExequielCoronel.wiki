@@ -1,5 +1,5 @@
 # Wiki
-Herramienta informática con el objetivo de crear paginas web de manera mas **agíl** y **intuitiva**, wiki es que de acceso publico es decir que cualquier persona puede editar y agregar información a paginas creadas con esta herramienta.
+Herramienta informática con el objetivo de crear paginas web de manera mas **agíl** e **intuitiva**, wiki es que de acceso publico es decir que cualquier persona puede editar y agregar información a paginas creadas con esta herramienta.
 
 ***
 
